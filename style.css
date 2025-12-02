@@ -1,0 +1,173 @@
+/* Fuente y estilos base */
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #e1bee7);
+    color: #333;
+}
+
+h1,
+h2 {
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+
+/* NAVBAR */
+
+nav {
+    background-color: #4772c7;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 100px 20px 60px;
+    background: #951010;
+    color: white;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #aa3f24;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #f5eae5;
+}
+
+
+/* IMAGEN MOVIBLE */
+
+.imagen-movible {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.imagen-movible img {
+    width: 300px;
+    height: 200px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.imagen-movible img:hover {
+    transform: translateX(30px) scale(1.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+/* GALERIA */
+
+.galeria {
+    background-color: #f3e5f5;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.galeria .imagenes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.galeria .imagenes img {
+    width: 200px;
+    height: 150px;
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+}
+
+.galeria .imagenes img:hover {
+    transform: scale(1.2) rotate(2deg);
+}
+
+
+/* INFO */
+
+.info {
+    padding: 60px 20px;
+    background-color: #fff3e0;
+    text-align: center;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer .redes a {
+    color: #ffe0b2;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer .redes a:hover {
+    text-decoration: underline;
+}
+
+.whatsapp {
+    margin-top: 15px;
+}
+
+.whatsapp a {
+    display: inline-block;
+    background-color: #25d366;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.whatsapp a:hover {
+    background-color: #1ebea5;
+}
